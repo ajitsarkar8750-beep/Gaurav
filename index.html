@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mintex Cloud Kitchen</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fafafa;
+color:#333;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1550547660-d9450f859349") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.55);
+padding:50px;
+border-radius:10px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:25px;
+}
+
+.btn{
+background:#ff6b35;
+color:white;
+padding:14px 28px;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#ff3c00;
+transform:scale(1.05);
+}
+
+/* SECTIONS */
+
+section{
+padding:70px 10%;
+text-align:center;
+}
+
+section h2{
+font-size:32px;
+margin-bottom:20px;
+color:#ff6b35;
+}
+
+/* ABOUT */
+
+.about p{
+max-width:700px;
+margin:auto;
+font-size:18px;
+line-height:1.6;
+}
+
+/* MENU */
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.menu-card{
+background:white;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+overflow:hidden;
+transition:0.3s;
+}
+
+.menu-card:hover{
+transform:translateY(-6px);
+}
+
+.menu-card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.menu-card h3{
+padding:15px;
+}
+
+/* ORDER */
+
+.order-buttons{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin-top:30px;
+}
+
+.order-btn{
+padding:15px 25px;
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:600;
+display:flex;
+align-items:center;
+gap:10px;
+transition:0.3s;
+}
+
+.whatsapp{background:#25D366;}
+.zomato{background:#e23744;}
+.swiggy{background:#fc8019;}
+
+.order-btn:hover{
+transform:scale(1.08);
+}
+
+/* INFO */
+
+.info-box{
+margin-top:15px;
+font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:#bbb;
+text-align:center;
+padding:20px;
+font-size:14px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Mintex</h1>
+
+<p>Fresh Homemade Food Delivered Fast</p>
+
+<a href="#order" class="btn">Order Now</a>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about">
+
+<h2>About Mintex</h2>
+
+<p>
+Mintex is a cloud kitchen dedicated to serving delicious shakes, refreshing mocktails, juicy burgers, and tasty sandwiches. 
+We focus on fresh ingredients, fast preparation, and great taste to deliver a satisfying experience to our customers.
+</p>
+
+</section>
+
+
+<!-- MENU -->
+
+<section>
+
+<h2>Menu Highlights</h2>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+<h3>Burgers</h3>
+</div>
+
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1553909489-cd47e0ef937f">
+<h3>Sandwiches</h3>
+</div>
+
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1551024601-bec78aea704b">
+<h3>Shakes</h3>
+</div>
+
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1551024709-8f23befc6c0c">
+<h3>Mocktails</h3>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ORDER -->
+
+<section id="order">
+
+<h2>Order Now</h2>
+
+<div class="order-buttons">
+
+<a href="https://wa.me/918882831009" class="order-btn whatsapp">
+<i class="fab fa-whatsapp"></i> WhatsApp Order
+</a>
+
+<a href="https://www.zomato.com/" class="order-btn zomato">
+<i class="fa-solid fa-utensils"></i> Order on Zomato
+</a>
+
+<a href="https://www.swiggy.com/" class="order-btn swiggy">
+<i class="fa-solid fa-burger"></i> Order on Swiggy
+</a>
+
+</div>
+
+</section>
+
+
+<!-- OPERATING HOURS -->
+
+<section>
+
+<h2>Operating Hours</h2>
+
+<div class="info-box">
+<i class="fa-regular fa-clock"></i>
+Operating Hours: <b>11 AM – 11 PM</b>
+</div>
+
+</section>
+
+
+<!-- LOCATION -->
+
+<section>
+
+<h2>Location</h2>
+
+<div class="info-box">
+<i class="fa-solid fa-location-dot"></i>
+Sector 11, Gurgaon
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section>
+
+<h2>Contact</h2>
+
+<div class="info-box">
+
+<p>For business enquiries contact</p>
+
+<b>Gaurav</b>
+
+<br><br>
+
+<i class="fa-solid fa-phone"></i>
+
++91 88828 31009
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+© 2026 Mintex Cloud Kitchen  
+<br>
+All Rights Reserved
+
+</footer>
+
+</body>
+</html>
